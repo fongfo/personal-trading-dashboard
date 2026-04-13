@@ -1,0 +1,8 @@
+{
+  "portfolio": [
+    {"ticker": "AAPL", "shares": 10, "cost": 175.5},
+    {"ticker": "NVDA", "shares": 5, "cost": 420.0},
+    {"ticker": "MSFT", "shares": 8, "cost": 310.0},
+    {"ticker": "TSLA", "shares": 3, "cost": 250.0}
+  ]
+}
